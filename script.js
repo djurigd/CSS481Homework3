@@ -40,7 +40,7 @@ function calculate() {
             // If the character is an operand
             // If we encounter multiplication or division
             if (expressionArray[curChar] === "*" || expressionArray[curChar] === "/") {
-                // Until we encounter subtraction or division
+                // Until we encounter subtraction or division or reached the end
                 while ((expressionArray[curChar] !== '+' && expressionArray[curChar] !== '-') && curChar >= 0) {
                     if (!isNaN(Number(expressionArray[curChar]))) {
                         // If it is a number, push to numStack
@@ -55,7 +55,7 @@ function calculate() {
                 }
 
                 // Calculate the multiplications and/or divisions
-                // Until there is no more operand in the stack
+                // Until there is no more operand in the stack and we didn't encounter plus or minus in stack
                 while (operandStack.length !== 0 && (operandStack[operandStack.length - 1] !== '+' && operandStack[operandStack.length - 1] !== '-')) {
                     // Pop out the numbers and operand
                     let a = numStack.pop();
