@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Davin Til Calculator</title>
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+    <body>
+        <h1>Davin Til's Calculator</h1>
+        <!-- Whole Calculator Build -->
+        <div class="calculator">
+            <div>
+                <input id="expression" readonly/>
+            </div>
+            <!-- Calculator Buttons (divided into rows) -->
+            <div class="button_inputs">
+                <!-- Row 1 -->
+                <button onclick="updateExpression(7)">7</button>
+                <button onclick="updateExpression(8)">8</button>
+                <button onclick="updateExpression(9)">9</button>
+                <button id="plus" onclick="updateExpression('+')">+</button>
+                    <!-- Row 2 -->
+                <button onclick="updateExpression(4)">4</button>
+                <button onclick="updateExpression(5)">5</button>
+                <button onclick="updateExpression(6)">6</button>
+                <button id="minus" onclick="updateExpression('-')">-</button>
+                <!-- Row 3 -->
+                <button onclick="updateExpression(1)">1</button>
+                <button onclick="updateExpression(2)">2</button>
+                <button onclick="updateExpression(3)">3</button>
+                <button id="multiply" onclick="updateExpression('*')">*</button>
+                <!-- Row 4 -->
+                <button id="clear" onclick="clearExpression()">C</button>
+                <button onclick="updateExpression(0)">0</button>
+                <button id="equal" onclick="calculate()">=</button>
+                <button id="divide" onclick="updateExpression('/')">/</button>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
